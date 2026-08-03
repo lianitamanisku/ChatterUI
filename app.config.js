@@ -35,6 +35,7 @@ module.exports = {
                 'android.permission.FOREGROUND_SERVICE',
                 'android.permission.WAKE_LOCK',
                 'android.permission.FOREGROUND_SERVICE_DATA_SYNC',
+                'android.permission.RECORD_AUDIO',
             ],
         },
         web: {
@@ -46,7 +47,11 @@ module.exports = {
             [
                 'expo-asset',
                 {
-                    assets: ['./assets/models/aibot.raw', './assets/models/llama3tokenizer.gguf'],
+                    assets: [
+                        './assets/models/aibot.raw',
+                        './assets/models/llama3tokenizer.gguf',
+                        './assets/models/vosk/model-en',
+                    ],
                 },
             ],
             [
@@ -98,6 +103,7 @@ module.exports = {
             './expo-build-plugins/usercert.plugin.js',
             './expo-build-plugins/rnllama.plugin.js',
             './expo-build-plugins/copyhtp.plugin.js',
+            'react-native-vosk',
         ],
         experiments: {
             typedRoutes: true,
